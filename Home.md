@@ -8,7 +8,7 @@ https://github.com/francescopasqualini/SpeedWagonFoundation/blob/master/Backlog.
 https://github.com/francescopasqualini/SpeedWagonFoundation/blob/master/UserStories.md
 
 Application deployed on Heroku:
-speedwagonfoundation-app.herokuapp.com
+https://speedwagonfoundation-app.herokuapp.com
 
 Github repository:
 https://github.com/francescopasqualini/SpeedWagonFoundation
