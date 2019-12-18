@@ -1,21 +1,21 @@
 Welcome to the SpeedWagonFoundation wiki!
 
-API description document(apiary link) : 
+APIs documentation (apiary link) : 
 https://speedwagonfoundationapp.docs.apiary.io/#
 
-Backlog:
+Backlog with APIs links:
 https://github.com/francescopasqualini/SpeedWagonFoundation/blob/master/Backlog.ods
 https://github.com/francescopasqualini/SpeedWagonFoundation/blob/master/UserStories.md
 
-Applicazione su heroku:
+Application deployed on Heroku:
 speedwagonfoundation-app.herokuapp.com
 
 Github repository:
 https://github.com/francescopasqualini/SpeedWagonFoundation
 
-descrizione del progetto e del processo SCRUM:
+Project description and SCRUM process:
 https://github.com/francescopasqualini/SpeedWagonFoundation/blob/master/report.md
 
-member of the team : 
+Team members: 
 https://github.com/francescopasqualini/SpeedWagonFoundation/blob/master/README.md
  
